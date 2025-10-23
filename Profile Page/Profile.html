@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DentaFile | Profile</title>
+  <link rel="stylesheet" href="Profile.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="user-section">
+        <h3>Benedict Solo Dimalanta</h3>
+      </div>
+      <nav class="menu">
+        <a href="../Home Page/Home.html" class="menu-item">🏠 Home</a>
+        <a href="../Patient Records/Patient.html" class="menu-item">🦷 Patient Records</a>
+        <a href="../Appointment/Appointment.html" class="menu-item">📅 Appointments</a>
+        <button class="menu-item">👩‍⚕️ Dentists</button>
+        <a href="../Profile/Profile.html" class="menu-item active">👤 Profile</a>
+      </nav>
+      <div class="bottom-menu">
+        <button class="menu-item" id="mode-toggle">🌙 Light Mode</button>
+        <button class="menu-item signout">🚪 Sign Out</button>
+      </div>
+      <div class="logo">AQ Dental Clinic</div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+      <header class="header">
+        <h1>User Profile</h1>
+        <p>View and manage your personal information</p>
+      </header>
+
+      <section class="profile-section">
+        <div class="profile-card">
+          <img src="../Assets/profile-placeholder.png" alt="Profile Picture" class="profile-pic" />
+          <h2>Benedict Solo Dimalanta</h2>
+          <p>Administrator</p>
+          <button class="edit-btn">✏️ Edit Profile</button>
+        </div>
+
+        <div class="info-card">
+          <h3>Personal Information</h3>
+          <div class="info-group">
+            <label>Full Name:</label>
+            <span>Benedict Solo Dimalanta</span>
+          </div>
+          <div class="info-group">
+            <label>Email:</label>
+            <span>benedict.dimalanta@example.com</span>
+          </div>
+          <div class="info-group">
+            <label>Phone:</label>
+            <span>+63 912 345 6789</span>
+          </div>
+          <div class="info-group">
+            <label>Role:</label>
+            <span>System Administrator</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="Profile.js"></script>
+</body>
+</html>
