@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DentaFile | Appointments</title>
+  <link rel="stylesheet" href="Appointment.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="user-section">
+        <h3>Benedict Solo Dimalanta</h3>
+      </div>
+      <nav class="menu">
+        <a href="../Home Page/Home.html" class="menu-item">🏠 Home</a>
+        <a href="../Patient Records/Patient.html" class="menu-item">🦷 Patient Records</a>
+        <a href="../Appointment/Appointment.html" class="menu-item active"> 📅 Appointments</a>
+        <button class="menu-item">👩‍⚕️ Dentists</button>
+        <button class="menu-item">⚙️ Settings</button>
+      </nav>
+      <div class="bottom-menu">
+        <button class="menu-item" id="mode-toggle">🌙 Light Mode</button>
+        <button class="menu-item signout">🚪 Sign Out</button>
+      </div>
+      <div class="logo">AQ Dental Clinic</div>
+    </aside>
+
+    <!-- Content -->
+    <div class="content">
+      <div class="header">
+        <h1>Appointments</h1>
+        <p>View patient appointments by date</p>
+      </div>
+
+      <div class="actions">
+        <input type="date" id="appointmentDate" />
+        <button id="viewBtn">View Appointments</button>
+      </div>
+
+      <table id="appointmentTable">
+        <thead>
+          <tr>
+            <th>Patient Name</th>
+            <th>Service</th>
+            <th>Time</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Filled dynamically -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="Appointment.js"></script>
+</body>
+</html>
